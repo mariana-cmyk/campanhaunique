@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campanha Mãe Única - Unique Automóveis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap');
+        body { font-family: 'Montserrat', sans-serif; }
+        .gradient-unique { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .accent-blue { color: #2563eb; }
+        .card-shadow { box-shadow: 0 10px 30px rgba(30, 58, 138, 0.1); }
+        .border-blue-accent { border-color: #3b82f6; }
+        .bg-blue-unique { background-color: #1e3a8a; }
+        .animate-spin-slow { animation: spin 8s linear infinite; }
+        @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <!-- Cabeçalho / Branding -->
+    <header class="gradient-unique text-white py-16 px-6 text-center border-b-8 border-blue-100">
+        <div class="mb-4">
+            <span class="text-blue-100 tracking-[0.3em] uppercase text-sm font-bold">Experiência Premium em Indaiatuba</span>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-bold mb-4">MÃE ÚNICA</h1>
+        <p class="text-xl md:text-2xl font-light italic text-blue-50">"Um presente extraordinário para quem é insubstituível."</p>
+        <div class="mt-8 inline-block bg-white text-blue-900 px-8 py-2 rounded-full font-bold uppercase tracking-widest text-base shadow-xl">
+            Unique Automóveis
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-6 space-y-16 -mt-8">
+        
+        <!-- Conceito da Campanha -->
+        <section class="bg-blue-50 p-10 rounded-3xl card-shadow border-l-8 border-blue-600">
+            <h2 class="text-2xl font-bold mb-4 flex items-center text-blue-900">
+                <i class="fas fa-certificate accent-blue mr-3"></i> O Conceito Unique
+            </h2>
+            <p class="text-blue-800 leading-relaxed">
+                Em Indaiatuba, a <strong>Unique Automóveis</strong> é sinónimo de confiança e exclusividade. Para este Dia das Mães, unimos a força do azul à pureza do branco para celebrar aquelas que nos guiam. Cada detalhe desta campanha foi desenhado para que o cliente sinta que a sua mãe merece o melhor — do atendimento ao prémio final na nossa roleta exclusiva.
+            </p>
+        </section>
+
+        <!-- Secção: A Experiência da Roleta -->
+        <section>
+            <div class="flex flex-col items-center text-center mb-10">
+                <i class="fas fa-dharmachakra text-5xl accent-blue mb-4 animate-spin-slow"></i>
+                <h2 class="text-4xl font-bold text-blue-900">Roleta de Prémios Unique</h2>
+                <div class="h-1 w-24 bg-blue-600 mt-2"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Itens da Roleta -->
+                <div class="bg-white p-8 rounded-2xl text-center card-shadow hover:border-blue-500 border-2 border-transparent transition-all">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-utensils text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-blue-900">Almoço Especial</h3>
+                    <p class="text-sm text-gray-500">Voucher gastronómico nos melhores parceiros de Indaiatuba.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl text-center card-shadow hover:border-blue-500 border-2 border-transparent transition-all">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gift text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-blue-900">Cesta Kit Beleza</h3>
+                    <p class="text-sm text-gray-500">Produtos premium para o bem-estar da sua mãe.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl text-center card-shadow hover:border-blue-500 border-2 border-transparent transition-all">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-car-wash text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-blue-900">Estética Automóvel</h3>
+                    <p class="text-sm text-gray-500">Lavagem completa com polimento para o novo carro.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl text-center card-shadow hover:border-blue-500 border-2 border-transparent transition-all">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gas-pump text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-blue-900">Vale Combustível</h3>
+                    <p class="text-sm text-gray-500">Crédito para garantir a primeira viagem em família.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plano por Sector -->
+        <section class="space-y-10">
+            <h2 class="text-3xl font-bold text-center text-blue-900">Plano de Acção Estratégico</h2>
+
+            <!-- Sector de Marketing -->
+            <div class="bg-white rounded-3xl overflow-hidden card-shadow border border-blue-100">
+                <div class="bg-blue-900 text-white p-6 flex justify-between items-center">
+                    <h3 class="text-xl font-bold tracking-wider uppercase">Marketing e Comunicação</h3>
+                    <i class="fas fa-bullhorn text-blue-200"></i>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div>
+                        <span class="text-blue-600 font-bold mb-3 block text-xs uppercase tracking-widest">Pré-Campanha</span>
+                        <ul class="text-sm space-y-3 text-gray-600">
+                            <li>• Campanhas de tráfego local (Indaiatuba/Salto/Itu).</li>
+                            <li>• Alteração da foto de perfil nas redes sociais (Azul/Branco).</li>
+                            <li>• Landing page exclusiva para reserva de test-drive.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <span class="text-blue-600 font-bold mb-3 block text-xs uppercase tracking-widest">Durante</span>
+                        <ul class="text-sm space-y-3 text-gray-600">
+                            <li>• Vídeos diários dos clientes a girar a roleta.</li>
+                            <li>• Parcerias com "Influencers" de Indaiatuba.</li>
+                            <li>• Postagens focadas em segurança e família.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <span class="text-blue-600 font-bold mb-3 block text-xs uppercase tracking-widest">Pós-Campanha</span>
+                        <ul class="text-sm space-y-3 text-gray-600">
+                            <li>• Compilado de entregas com a banda sonora da campanha.</li>
+                            <li>• Análise de conversão e feedback de leads.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sector de Vendas -->
+            <div class="bg-blue-900 rounded-3xl overflow-hidden shadow-2xl">
+                <div class="bg-white/10 p-6 flex justify-between items-center border-b border-white/10">
+                    <h3 class="text-xl font-bold tracking-wider text-white uppercase">Equipa Comercial</h3>
+                    <i class="fas fa-users text-blue-300"></i>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-10 text-blue-50">
+                    <div>
+                        <h4 class="text-xs font-black text-blue-300 mb-3 uppercase">Preparação</h4>
+                        <ul class="text-sm space-y-3 opacity-90">
+                            <li>• Ligação para base de clientes antigos (Oportunidade de troca).</li>
+                            <li>• Treino de abordagem: "Vender o sonho da Mãe".</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-black text-blue-300 mb-3 uppercase">Execução</h4>
+                        <ul class="text-sm space-y-3 opacity-90">
+                            <li>• Convite para café da manhã na loja aos Sábados.</li>
+                            <li>• Fechamento focado nos benefícios da roleta.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-black text-blue-300 mb-3 uppercase">Fidelização</h4>
+                        <ul class="text-sm space-y-3 opacity-90">
+                            <li>• Envio de foto emoldurada da entrega do veículo.</li>
+                            <li>• Pedido de recomendação via WhatsApp.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sector Operacional -->
+            <div class="bg-white rounded-3xl overflow-hidden card-shadow border border-blue-100">
+                <div class="bg-slate-50 p-6 flex justify-between items-center">
+                    <h3 class="text-xl font-bold tracking-wider text-blue-900 uppercase">Operações e ADM</h3>
+                    <i class="fas fa-check-circle text-blue-600"></i>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div>
+                        <h4 class="text-xs font-black text-gray-400 mb-3 uppercase">Logística</h4>
+                        <ul class="text-sm space-y-3 text-gray-600">
+                            <li>• Organização física da roleta no showroom.</li>
+                            <li>• Gestão de entrega de prémios imediatos.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-black text-gray-400 mb-3 uppercase">Qualidade</h4>
+                        <ul class="text-sm space-y-3 text-gray-600">
+                            <li>• Revisão 360º de todos os carros vendidos na campanha.</li>
+                            <li>• Agilidade na aprovação de crédito bancário.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-black text-gray-400 mb-3 uppercase">Relatórios</h4>
+                        <ul class="text-sm space-y-3 text-gray-600">
+                            <li>• Monitorização diária de vendas vs meta.</li>
+                            <li>• Pesquisa de satisfação pós-giro de roleta.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rodapé de Acção -->
+        <section class="bg-blue-600 p-12 rounded-[3rem] text-center text-white shadow-2xl relative overflow-hidden">
+            <h2 class="text-3xl font-bold mb-6 italic">Mês das Mães na Unique Automóveis</h2>
+            <p class="text-xl mb-10 opacity-90">Acelere o coração de quem você ama com um presente Único.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="bg-white text-blue-900 px-10 py-3 rounded-2xl font-bold shadow-lg">FOCO NO RESULTADO</div>
+                <div class="bg-blue-800 border border-blue-400 px-8 py-3 rounded-2xl font-medium italic">Indaiatuba - SP</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white text-blue-900/40 py-12 text-center text-sm border-t border-blue-50">
+        <p class="mb-2 font-bold uppercase tracking-widest">Unique Automóveis</p>
+        <p>&copy; 2024 Plano de Vendas - Dia das Mães</p>
+    </footer>
+
+</body>
+</html>
